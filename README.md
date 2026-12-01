@@ -15,6 +15,8 @@
 #### 2. Key Implementations
 
 - **Database Design:** 요구사항 분석을 통한 ERD 설계, 테이블 정규화 및 제약조건 설정
+  <img width="3070" height="1482" alt="원데이 클래스 예약 시스템" src="https://github.com/user-attachments/assets/591b2890-e72c-46f0-a219-d408517bf937" />
+
 - **SQL Implementation:** 테이블 생성, 가상 데이터 삽입 및 데이터 관리 쿼리 작성
 - **Privacy Protection:** K-Anonymity 및 L-Diversity 모델을 활용한 개인정보 비식별화
 - **Access Control:** 사용자 역할(Role)에 따른 데이터베이스 접근 권한 분리
